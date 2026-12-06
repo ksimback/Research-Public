@@ -577,6 +577,7 @@ Gateways are a different product category from the providers above. They route r
 - **Unify** — Auto-routing based on per-prompt benchmarks of cost/quality/latency.
 - **Martian** — The OG "model router" — routes per-request to optimal model.
 - **Abacus RouteLLM** — Included with Abacus ChatLLM $10 sub; closed-source but unified API across frontier + OSS.
+- **[MartLLM](https://martllm.com)** (formerly UberLLM) — Marketplace gateway: one OpenAI- and Anthropic-compatible key (base URL `https://api.martllm.com/v1`) for 629 text, image, video, music and speech models, each request served by a third-party provider, usually below list price. Prepaid from $5 by card or PayPal, no subscription, no ID/KYC check; requests that fail are not billed. MCP server included.
 
 ---
 
